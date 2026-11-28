@@ -1,4 +1,4 @@
-# proxy rules: 24553
+# proxy rules: 24550
 DOMAIN,ip.cn
 DOMAIN,eep.io
 DOMAIN,ipxy.io
@@ -221,7 +221,6 @@ DOMAIN,phishing.army
 DOMAIN,pics.vpdmm.cc
 DOMAIN,pomf2.lain.la
 DOMAIN,r2.dejavu.moe
-DOMAIN,r2cdn.c7d.dev
 DOMAIN,s.slideme.org
 DOMAIN,s3.go2778.com
 DOMAIN,static.ffx.io
@@ -320,7 +319,6 @@ DOMAIN,rt3.maphub.net
 DOMAIN,s.midishow.net
 DOMAIN,s1.divhunt.com
 DOMAIN,s3.2233778.xyz
-DOMAIN,scdn.clerk.com
 DOMAIN,sdk.qikify.com
 DOMAIN,sites.super.so
 DOMAIN,st.prntscr.com
@@ -600,7 +598,6 @@ DOMAIN,rsshub.isrss.com
 DOMAIN,rsshub.umzzz.com
 DOMAIN,s1.maxstream.org
 DOMAIN,s8.maxstream.org
-DOMAIN,segapi.clerk.com
 DOMAIN,static.bit.cloud
 DOMAIN,static.bodor.com
 DOMAIN,static.cohere.so
@@ -910,7 +907,6 @@ DOMAIN,player.cnevids.com
 DOMAIN,plugins.dprint.dev
 DOMAIN,public.hare200.com
 DOMAIN,public.popclip.app
-DOMAIN,r2cdn.corespeed.io
 DOMAIN,registry.oomol.com
 DOMAIN,rss.wudifeixue.com
 DOMAIN,rsshub.asailor.org
@@ -1323,6 +1319,7 @@ DOMAIN,cdn.earthroulette.com
 DOMAIN,cdn.freebiesupply.com
 DOMAIN,cdn.heapanalytics.com
 DOMAIN,cdn.joincommunity.xyz
+DOMAIN,cdn.protect.clerk.com
 DOMAIN,cdn.shoppinggives.com
 DOMAIN,cdn.simplelocalize.io
 DOMAIN,cdn.sitesearch360.com
@@ -1508,7 +1505,6 @@ DOMAIN,assets.buttondown.email
 DOMAIN,assets.clever-cloud.com
 DOMAIN,assets.clickfunnels.com
 DOMAIN,assets.lemonsqueezy.com
-DOMAIN,assets.mcp.corespeed.io
 DOMAIN,assets.singaporeair.com
 DOMAIN,assets.streamlinehq.com
 DOMAIN,assets1.lottiefiles.com
@@ -1643,8 +1639,6 @@ DOMAIN,pha-prx.ops.cloud.nx.app
 DOMAIN,platforms.makemytrip.com
 DOMAIN,prod-images.rippling.com
 DOMAIN,service-icons.zeabur.com
-DOMAIN,showcase.abovemarket.com
-DOMAIN,spotlightimage.biggo.com
 DOMAIN,static-assets.vinted.com
 DOMAIN,static-forms.klaviyo.com
 DOMAIN,static-r2.gear4music.com
@@ -1844,6 +1838,7 @@ DOMAIN,static-assets-web.flixcart.com
 DOMAIN,static.websites.data-crypt.com
 DOMAIN,thumbnails.applegamingwiki.com
 DOMAIN,uploads-cdn.omnicalculator.com
+DOMAIN,cdn-resize-prod-com.500px.cloud
 DOMAIN,cdn-widgetsrepository.yotpo.com
 DOMAIN,cdn.techcommunity.microsoft.com
 DOMAIN,datarouter.apps.netherrealm.com
@@ -2421,6 +2416,7 @@ DOMAIN-SUFFIX,afp.com
 DOMAIN-SUFFIX,afr.com
 DOMAIN-SUFFIX,agrd.io
 DOMAIN-SUFFIX,agu.org
+DOMAIN-SUFFIX,aicu.cc
 DOMAIN-SUFFIX,ak1.net
 DOMAIN-SUFFIX,alfa.me
 DOMAIN-SUFFIX,alt.com
@@ -10644,6 +10640,7 @@ DOMAIN-SUFFIX,dafagood.com
 DOMAIN-SUFFIX,dajiyuan.com
 DOMAIN-SUFFIX,damplips.com
 DOMAIN-SUFFIX,dandanzan.cc
+DOMAIN-SUFFIX,danmakus.com
 DOMAIN-SUFFIX,darktech.org
 DOMAIN-SUFFIX,dartlang.org
 DOMAIN-SUFFIX,dashlane.com
@@ -14317,6 +14314,7 @@ DOMAIN-SUFFIX,sosreader.com
 DOMAIN-SUFFIX,soul-plus.net
 DOMAIN-SUFFIX,sourcehut.org
 DOMAIN-SUFFIX,sowers.org.hk
+DOMAIN-SUFFIX,spacedesk.net
 DOMAIN-SUFFIX,spacemail.com
 DOMAIN-SUFFIX,spaceship.com
 DOMAIN-SUFFIX,spankbang.com
@@ -17859,7 +17857,6 @@ DOMAIN-SUFFIX,staticblitz.com
 DOMAIN-SUFFIX,staticimgly.com
 DOMAIN-SUFFIX,staticstack.net
 DOMAIN-SUFFIX,staticworld.net
-DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,steel-storm.com
 DOMAIN-SUFFIX,stimorolsex.com

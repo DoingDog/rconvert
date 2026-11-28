@@ -1,6 +1,7 @@
-# dirt rules: 57915
+# dirt rules: 57946
 HOST,url.cn,LIST
 HOST,i.dell.com,LIST
+HOST,weixin.com,LIST
 HOST,127.skk.moe,LIST
 HOST,dl.ubnt.com,LIST
 HOST,kms.03k.org,LIST
@@ -14,7 +15,9 @@ HOST,cdn.angruo.com,LIST
 HOST,lv.queniujq.cn,LIST
 HOST,config.ubnt.com,LIST
 HOST,end.shallow.ink,LIST
+HOST,kc.kexinshe.com,LIST
 HOST,www.layuicdn.com,LIST
+HOST,www.libvideo.com,LIST
 HOST,captive.apple.com,LIST
 HOST,ip.istatmenus.app,LIST
 HOST,local.adguard.org,LIST
@@ -52,7 +55,6 @@ HOST,steamcommunity-a.akamaihd.net,LIST
 HOST,images-cn.ssl-images-amazon.com,LIST
 HOST,upos-bstar-mirrorakam.akamaized.net,LIST
 HOST,upos-bstar1-mirrorakam.akamaized.net,LIST
-HOST-KEYWORD,-cn,LIST
 HOST-KEYWORD,qiyi,LIST
 HOST-KEYWORD,baidu,LIST
 HOST-KEYWORD,alicdn,LIST
@@ -31122,6 +31124,7 @@ HOST-SUFFIX,didikaihei.cn,LIST
 HOST-SUFFIX,didiqiche.com,LIST
 HOST-SUFFIX,diertaoke.com,LIST
 HOST-SUFFIX,difengyun.com,LIST
+HOST-SUFFIX,dig.bdurl.net,LIST
 HOST-SUFFIX,digi-dance.cn,LIST
 HOST-SUFFIX,digiccykp.com,LIST
 HOST-SUFFIX,digiloong.com,LIST
@@ -31388,6 +31391,7 @@ HOST-SUFFIX,ewetqkcxq.com,LIST
 HOST-SUFFIX,ewiqpueki.com,LIST
 HOST-SUFFIX,ewpackegr.com,LIST
 HOST-SUFFIX,ewprwtfia.com,LIST
+HOST-SUFFIX,ex.puata.info,LIST
 HOST-SUFFIX,excelhome.net,LIST
 HOST-SUFFIX,exeedcars.com,LIST
 HOST-SUFFIX,exiliumgf.com,LIST
@@ -43876,6 +43880,7 @@ HOST-SUFFIX,yidaplatform.com,LIST
 HOST-SUFFIX,yidianliulan.com,LIST
 HOST-SUFFIX,yigongjia.org.cn,LIST
 HOST-SUFFIX,yihaodianimg.com,LIST
+HOST-SUFFIX,yiliao.hupan.com,LIST
 HOST-SUFFIX,yiliucapital.com,LIST
 HOST-SUFFIX,yinfinity.com.cn,LIST
 HOST-SUFFIX,yingdonglive.com,LIST
@@ -45957,6 +45962,7 @@ HOST-SUFFIX,nikaixinjiuhao.com,LIST
 HOST-SUFFIX,nj-tencentclb.work,LIST
 HOST-SUFFIX,nongminjingsai.com,LIST
 HOST-SUFFIX,nongminjingsai.net,LIST
+HOST-SUFFIX,noxagile.duapp.com,LIST
 HOST-SUFFIX,observation-cma.cn,LIST
 HOST-SUFFIX,onethingnastar.com,LIST
 HOST-SUFFIX,onlinesolutions.cn,LIST
@@ -46371,6 +46377,7 @@ HOST-SUFFIX,aliyunedge-pipe.net,LIST
 HOST-SUFFIX,aliyunedge-test.com,LIST
 HOST-SUFFIX,ami-alliance.org.cn,LIST
 HOST-SUFFIX,amphiprionsebae.com,LIST
+HOST-SUFFIX,androidgo.duapp.com,LIST
 HOST-SUFFIX,anhuidigital.org.cn,LIST
 HOST-SUFFIX,anticheatexpert.com,LIST
 HOST-SUFFIX,apaas-zone-test.com,LIST
@@ -47992,8 +47999,11 @@ HOST-SUFFIX,youkarsreturnoftheking.com,LIST
 HOST-SUFFIX,alibabaglobalinitatives.com,LIST
 HOST-SUFFIX,bjhldycft-tencentclb.com.cn,LIST
 HOST-SUFFIX,cdn.odc.officeapps.live.com,LIST
+HOST-SUFFIX,cn-east-2.myhuaweicloud.com,LIST
+HOST-SUFFIX,cn-east-3.myhuaweicloud.com,LIST
 HOST-SUFFIX,dl-vip.pcfaster.baidu.co.th,LIST
 HOST-SUFFIX,engage.cloudflareclient.com,LIST
+HOST-SUFFIX,eu-west-0.myhuaweicloud.com,LIST
 HOST-SUFFIX,kingsoft-office-service.com,LIST
 HOST-SUFFIX,kuai666bjs3gsymi6v4h5pz.com,LIST
 HOST-SUFFIX,pangolin-sdk-toutiao0-b.com,LIST
@@ -48012,7 +48022,18 @@ HOST-SUFFIX,shwxzfjpyzc-tencentclb.work,LIST
 HOST-SUFFIX,store.apple.com.edgekey.net,LIST
 HOST-SUFFIX,tencentdigitalassistant.com,LIST
 HOST-SUFFIX,tencentelasticsearch.com.cn,LIST
+HOST-SUFFIX,af-south-1.myhuaweicloud.com,LIST
 HOST-SUFFIX,cloud-industry-delivery.site,LIST
+HOST-SUFFIX,cn-north-1.myhuaweicloud.com,LIST
+HOST-SUFFIX,cn-north-2.myhuaweicloud.com,LIST
+HOST-SUFFIX,cn-north-3.myhuaweicloud.com,LIST
+HOST-SUFFIX,cn-north-4.myhuaweicloud.com,LIST
+HOST-SUFFIX,cn-north-5.myhuaweicloud.com,LIST
+HOST-SUFFIX,cn-north-6.myhuaweicloud.com,LIST
+HOST-SUFFIX,cn-north-9.myhuaweicloud.com,LIST
+HOST-SUFFIX,cn-south-1.myhuaweicloud.com,LIST
+HOST-SUFFIX,cn-south-2.myhuaweicloud.com,LIST
+HOST-SUFFIX,cn-south-4.myhuaweicloud.com,LIST
 HOST-SUFFIX,contributiondissector.com.cn,LIST
 HOST-SUFFIX,download.developer.apple.com,LIST
 HOST-SUFFIX,feishuopenplatformrecord.com,LIST
@@ -48022,6 +48043,8 @@ HOST-SUFFIX,harrypottermagicawakened.com,LIST
 HOST-SUFFIX,infiniteborders3kingdoms.com,LIST
 HOST-SUFFIX,iosapps.itunes.g.aaplimg.com,LIST
 HOST-SUFFIX,kuai666bjeve6ks43qyw4vc8.com,LIST
+HOST-SUFFIX,la-north-2.myhuaweicloud.com,LIST
+HOST-SUFFIX,la-south-2.myhuaweicloud.com,LIST
 HOST-SUFFIX,osxapps.itunes.g.aaplimg.com,LIST
 HOST-SUFFIX,sh-pod2-smp-device.apple.com,LIST
 HOST-SUFFIX,shhqcftfzhj-tencentclb.cloud,LIST
@@ -48032,6 +48055,8 @@ HOST-SUFFIX,tj-pod1-smp-device.apple.com,LIST
 HOST-SUFFIX,edgeone-browser-rendering.com,LIST
 HOST-SUFFIX,feishu-3rd-party-services.com,LIST
 HOST-SUFFIX,lenovo.com.cdn.cloudflare.net,LIST
+HOST-SUFFIX,na-mexico-1.myhuaweicloud.com,LIST
+HOST-SUFFIX,sa-brazil-1.myhuaweicloud.com,LIST
 HOST-SUFFIX,shazam-insights.cdn-apple.com,LIST
 HOST-SUFFIX,socialbasecustomercontent.com,LIST
 HOST-SUFFIX,uat1.bfsspadserver.8le8le.com,LIST
@@ -48040,8 +48065,14 @@ HOST-SUFFIX,edgeone-browser-rendering-cn.cn,LIST
 HOST-SUFFIX,guzzoni-apple-com.v.aaplimg.com,LIST
 HOST-SUFFIX,store.storeimages.cdn-apple.com,LIST
 HOST-SUFFIX,swallow-apple-com.v.aaplimg.com,LIST
+HOST-SUFFIX,ap-southeast-1.myhuaweicloud.com,LIST
+HOST-SUFFIX,ap-southeast-2.myhuaweicloud.com,LIST
+HOST-SUFFIX,ap-southeast-3.myhuaweicloud.com,LIST
+HOST-SUFFIX,cn-northeast-1.myhuaweicloud.com,LIST
 HOST-SUFFIX,cn-smp-paymentservices.apple.com,LIST
+HOST-SUFFIX,cn-southwest-2.myhuaweicloud.com,LIST
 HOST-SUFFIX,edgeone-browser-rendering-cn.com,LIST
+HOST-SUFFIX,ru-northwest-2.myhuaweicloud.com,LIST
 HOST-SUFFIX,upos-hz-mirrorakam.akamaized.net,LIST
 HOST-SUFFIX,edgeone-browser-rendering-dev.com,LIST
 HOST-SUFFIX,mnc000.mcc460.pub.3gppnetwork.org,LIST

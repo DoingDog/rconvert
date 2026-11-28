@@ -1,6 +1,7 @@
-# dirt rules: 17134
+# dirt rules: 17165
 DOMAIN,url.cn
 DOMAIN,i.dell.com
+DOMAIN,weixin.com
 DOMAIN,127.skk.moe
 DOMAIN,dl.ubnt.com
 DOMAIN,kms.03k.org
@@ -14,7 +15,9 @@ DOMAIN,cdn.angruo.com
 DOMAIN,lv.queniujq.cn
 DOMAIN,config.ubnt.com
 DOMAIN,end.shallow.ink
+DOMAIN,kc.kexinshe.com
 DOMAIN,www.layuicdn.com
+DOMAIN,www.libvideo.com
 DOMAIN,captive.apple.com
 DOMAIN,ip.istatmenus.app
 DOMAIN,local.adguard.org
@@ -52,7 +55,6 @@ DOMAIN,steamcommunity-a.akamaihd.net
 DOMAIN,images-cn.ssl-images-amazon.com
 DOMAIN,upos-bstar-mirrorakam.akamaized.net
 DOMAIN,upos-bstar1-mirrorakam.akamaized.net
-DOMAIN-KEYWORD,-cn
 DOMAIN-KEYWORD,qiyi
 DOMAIN-KEYWORD,baidu
 DOMAIN-KEYWORD,alicdn
@@ -4924,6 +4926,7 @@ DOMAIN-SUFFIX,dengguobi.com
 DOMAIN-SUFFIX,dicmusic.club
 DOMAIN-SUFFIX,didi-food.com
 DOMAIN-SUFFIX,didialift.com
+DOMAIN-SUFFIX,dig.bdurl.net
 DOMAIN-SUFFIX,dilidili.wang
 DOMAIN-SUFFIX,dl.eccdnx.com
 DOMAIN-SUFFIX,dockerone.com
@@ -4956,6 +4959,7 @@ DOMAIN-SUFFIX,edgeceler.com
 DOMAIN-SUFFIX,edgemonix.top
 DOMAIN-SUFFIX,eflycloud.com
 DOMAIN-SUFFIX,enterdesk.com
+DOMAIN-SUFFIX,ex.puata.info
 DOMAIN-SUFFIX,excelhome.net
 DOMAIN-SUFFIX,exiliumgf.com
 DOMAIN-SUFFIX,expreview.com
@@ -6624,6 +6628,7 @@ DOMAIN-SUFFIX,xinpianchang.com
 DOMAIN-SUFFIX,xinrenxinshi.com
 DOMAIN-SUFFIX,yidianliulan.com
 DOMAIN-SUFFIX,yihaodianimg.com
+DOMAIN-SUFFIX,yiliao.hupan.com
 DOMAIN-SUFFIX,yingjiesheng.com
 DOMAIN-SUFFIX,yingjiesheng.net
 DOMAIN-SUFFIX,yiwanzhushou.com
@@ -6900,6 +6905,7 @@ DOMAIN-SUFFIX,lenovoeservice.com
 DOMAIN-SUFFIX,madsrevolution.net
 DOMAIN-SUFFIX,mashangfangxin.com
 DOMAIN-SUFFIX,modelarts-maas.com
+DOMAIN-SUFFIX,noxagile.duapp.com
 DOMAIN-SUFFIX,oracle-tencent.com
 DOMAIN-SUFFIX,oracle-tencent.net
 DOMAIN-SUFFIX,originalstatic.com
@@ -6961,6 +6967,7 @@ DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
 DOMAIN-SUFFIX,alibabapictures.com
+DOMAIN-SUFFIX,androidgo.duapp.com
 DOMAIN-SUFFIX,anticheatexpert.com
 DOMAIN-SUFFIX,apaas-zone-test.com
 DOMAIN-SUFFIX,auto-validation.com
@@ -7205,20 +7212,36 @@ DOMAIN-SUFFIX,publicassets.cdn-apple.com
 DOMAIN-SUFFIX,stocks-sparkline.apple.com
 DOMAIN-SUFFIX,updates-http.cdn-apple.com
 DOMAIN-SUFFIX,cdn.odc.officeapps.live.com
+DOMAIN-SUFFIX,cn-east-2.myhuaweicloud.com
+DOMAIN-SUFFIX,cn-east-3.myhuaweicloud.com
 DOMAIN-SUFFIX,dl-vip.pcfaster.baidu.co.th
 DOMAIN-SUFFIX,engage.cloudflareclient.com
+DOMAIN-SUFFIX,eu-west-0.myhuaweicloud.com
 DOMAIN-SUFFIX,kingsoft-office-service.com
 DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com
 DOMAIN-SUFFIX,seed-sequoia.siri.apple.com
 DOMAIN-SUFFIX,seed-swallow.siri.apple.com
 DOMAIN-SUFFIX,store.apple.com.edgekey.net
 DOMAIN-SUFFIX,tencentdigitalassistant.com
+DOMAIN-SUFFIX,af-south-1.myhuaweicloud.com
 DOMAIN-SUFFIX,cloud-industry-delivery.site
+DOMAIN-SUFFIX,cn-north-1.myhuaweicloud.com
+DOMAIN-SUFFIX,cn-north-2.myhuaweicloud.com
+DOMAIN-SUFFIX,cn-north-3.myhuaweicloud.com
+DOMAIN-SUFFIX,cn-north-4.myhuaweicloud.com
+DOMAIN-SUFFIX,cn-north-5.myhuaweicloud.com
+DOMAIN-SUFFIX,cn-north-6.myhuaweicloud.com
+DOMAIN-SUFFIX,cn-north-9.myhuaweicloud.com
+DOMAIN-SUFFIX,cn-south-1.myhuaweicloud.com
+DOMAIN-SUFFIX,cn-south-2.myhuaweicloud.com
+DOMAIN-SUFFIX,cn-south-4.myhuaweicloud.com
 DOMAIN-SUFFIX,download.developer.apple.com
 DOMAIN-SUFFIX,feishuopenplatformrecord.com
 DOMAIN-SUFFIX,gspe11-2-cn-ssl.ls.apple.com
 DOMAIN-SUFFIX,gspe19-2-cn-ssl.ls.apple.com
 DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com
+DOMAIN-SUFFIX,la-north-2.myhuaweicloud.com
+DOMAIN-SUFFIX,la-south-2.myhuaweicloud.com
 DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com
 DOMAIN-SUFFIX,sh-pod2-smp-device.apple.com
 DOMAIN-SUFFIX,smp-device-content.apple.com
@@ -7226,12 +7249,20 @@ DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 DOMAIN-SUFFIX,tj-pod1-smp-device.apple.com
 DOMAIN-SUFFIX,feishu-3rd-party-services.com
 DOMAIN-SUFFIX,lenovo.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,na-mexico-1.myhuaweicloud.com
+DOMAIN-SUFFIX,sa-brazil-1.myhuaweicloud.com
 DOMAIN-SUFFIX,shazam-insights.cdn-apple.com
 DOMAIN-SUFFIX,uat1.bfsspadserver.8le8le.com
 DOMAIN-SUFFIX,guzzoni-apple-com.v.aaplimg.com
 DOMAIN-SUFFIX,store.storeimages.cdn-apple.com
 DOMAIN-SUFFIX,swallow-apple-com.v.aaplimg.com
+DOMAIN-SUFFIX,ap-southeast-1.myhuaweicloud.com
+DOMAIN-SUFFIX,ap-southeast-2.myhuaweicloud.com
+DOMAIN-SUFFIX,ap-southeast-3.myhuaweicloud.com
+DOMAIN-SUFFIX,cn-northeast-1.myhuaweicloud.com
 DOMAIN-SUFFIX,cn-smp-paymentservices.apple.com
+DOMAIN-SUFFIX,cn-southwest-2.myhuaweicloud.com
+DOMAIN-SUFFIX,ru-northwest-2.myhuaweicloud.com
 DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,mnc000.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mnc002.mcc460.pub.3gppnetwork.org

@@ -1,4 +1,4 @@
-# dirt rules: 7223
+# dirt rules: 7255
 .cn
 .m2m
 .yun
@@ -1638,6 +1638,7 @@ url.cn
 .zysou.com
 .zyyct.com
 i.dell.com
+weixin.com
 .055110.com
 .100tal.com
 .114chn.com
@@ -4862,6 +4863,7 @@ www.yxssp.com
 .dicmusic.club
 .didi-food.com
 .didialift.com
+.dig.bdurl.net
 .dilidili.wang
 .dl.eccdnx.com
 .dockerone.com
@@ -4894,6 +4896,7 @@ www.yxssp.com
 .edgemonix.top
 .eflycloud.com
 .enterdesk.com
+.ex.puata.info
 .excelhome.net
 .exiliumgf.com
 .expreview.com
@@ -5881,6 +5884,7 @@ lv.queniujq.cn
 .zuowenwang.net
 config.ubnt.com
 end.shallow.ink
+kc.kexinshe.com
 .163industry.com
 .360huzhubao.com
 .360webcache.com
@@ -6271,6 +6275,7 @@ end.shallow.ink
 .zhuayoukong.com
 .zhuoyuegame.com
 www.layuicdn.com
+www.libvideo.com
 .120askimages.com
 .189smarthome.com
 .51kandianshi.com
@@ -6567,6 +6572,7 @@ www.layuicdn.com
 .xinrenxinshi.com
 .yidianliulan.com
 .yihaodianimg.com
+.yiliao.hupan.com
 .yingjiesheng.com
 .yingjiesheng.net
 .yiwanzhushou.com
@@ -6851,6 +6857,7 @@ time.xtracloud.net
 .madsrevolution.net
 .mashangfangxin.com
 .modelarts-maas.com
+.noxagile.duapp.com
 .oracle-tencent.com
 .oracle-tencent.net
 .originalstatic.com
@@ -6917,6 +6924,7 @@ ocsp.globalsign.com
 .alibabacloud.com.sg
 .alibabacloud.com.tw
 .alibabapictures.com
+.androidgo.duapp.com
 .anticheatexpert.com
 .apaas-zone-test.com
 .auto-validation.com
@@ -7180,8 +7188,11 @@ blzddist1-a.akamaihd.net
 .updates-http.cdn-apple.com
 p-bstarstatic.akamaized.net
 .cdn.odc.officeapps.live.com
+.cn-east-2.myhuaweicloud.com
+.cn-east-3.myhuaweicloud.com
 .dl-vip.pcfaster.baidu.co.th
 .engage.cloudflareclient.com
+.eu-west-0.myhuaweicloud.com
 .kingsoft-office-service.com
 .pglstatp-snssdk-toutiao.com
 .seed-sequoia.siri.apple.com
@@ -7189,12 +7200,25 @@ p-bstarstatic.akamaized.net
 .store.apple.com.edgekey.net
 .tencentdigitalassistant.com
 config.uca.cloud.unity3d.com
+.af-south-1.myhuaweicloud.com
 .cloud-industry-delivery.site
+.cn-north-1.myhuaweicloud.com
+.cn-north-2.myhuaweicloud.com
+.cn-north-3.myhuaweicloud.com
+.cn-north-4.myhuaweicloud.com
+.cn-north-5.myhuaweicloud.com
+.cn-north-6.myhuaweicloud.com
+.cn-north-9.myhuaweicloud.com
+.cn-south-1.myhuaweicloud.com
+.cn-south-2.myhuaweicloud.com
+.cn-south-4.myhuaweicloud.com
 .download.developer.apple.com
 .feishuopenplatformrecord.com
 .gspe11-2-cn-ssl.ls.apple.com
 .gspe19-2-cn-ssl.ls.apple.com
 .iosapps.itunes.g.aaplimg.com
+.la-north-2.myhuaweicloud.com
+.la-south-2.myhuaweicloud.com
 .osxapps.itunes.g.aaplimg.com
 .sh-pod2-smp-device.apple.com
 .smp-device-content.apple.com
@@ -7203,13 +7227,21 @@ config.uca.cloud.unity3d.com
 steamcommunity-a.akamaihd.net
 .feishu-3rd-party-services.com
 .lenovo.com.cdn.cloudflare.net
+.na-mexico-1.myhuaweicloud.com
+.sa-brazil-1.myhuaweicloud.com
 .shazam-insights.cdn-apple.com
 .uat1.bfsspadserver.8le8le.com
 images-cn.ssl-images-amazon.com
 .guzzoni-apple-com.v.aaplimg.com
 .store.storeimages.cdn-apple.com
 .swallow-apple-com.v.aaplimg.com
+.ap-southeast-1.myhuaweicloud.com
+.ap-southeast-2.myhuaweicloud.com
+.ap-southeast-3.myhuaweicloud.com
+.cn-northeast-1.myhuaweicloud.com
 .cn-smp-paymentservices.apple.com
+.cn-southwest-2.myhuaweicloud.com
+.ru-northwest-2.myhuaweicloud.com
 .upos-hz-mirrorakam.akamaized.net
 .mnc000.mcc460.pub.3gppnetwork.org
 .mnc002.mcc460.pub.3gppnetwork.org

@@ -1,4 +1,4 @@
-# proxy rules: 24805
+# proxy rules: 24802
 HOST,ip.cn,LIST
 HOST,eep.io,LIST
 HOST,ipxy.io,LIST
@@ -221,7 +221,6 @@ HOST,phishing.army,LIST
 HOST,pics.vpdmm.cc,LIST
 HOST,pomf2.lain.la,LIST
 HOST,r2.dejavu.moe,LIST
-HOST,r2cdn.c7d.dev,LIST
 HOST,s.slideme.org,LIST
 HOST,s3.go2778.com,LIST
 HOST,static.ffx.io,LIST
@@ -320,7 +319,6 @@ HOST,rt3.maphub.net,LIST
 HOST,s.midishow.net,LIST
 HOST,s1.divhunt.com,LIST
 HOST,s3.2233778.xyz,LIST
-HOST,scdn.clerk.com,LIST
 HOST,sdk.qikify.com,LIST
 HOST,sites.super.so,LIST
 HOST,st.prntscr.com,LIST
@@ -600,7 +598,6 @@ HOST,rsshub.isrss.com,LIST
 HOST,rsshub.umzzz.com,LIST
 HOST,s1.maxstream.org,LIST
 HOST,s8.maxstream.org,LIST
-HOST,segapi.clerk.com,LIST
 HOST,static.bit.cloud,LIST
 HOST,static.bodor.com,LIST
 HOST,static.cohere.so,LIST
@@ -910,7 +907,6 @@ HOST,player.cnevids.com,LIST
 HOST,plugins.dprint.dev,LIST
 HOST,public.hare200.com,LIST
 HOST,public.popclip.app,LIST
-HOST,r2cdn.corespeed.io,LIST
 HOST,registry.oomol.com,LIST
 HOST,rss.wudifeixue.com,LIST
 HOST,rsshub.asailor.org,LIST
@@ -1323,6 +1319,7 @@ HOST,cdn.earthroulette.com,LIST
 HOST,cdn.freebiesupply.com,LIST
 HOST,cdn.heapanalytics.com,LIST
 HOST,cdn.joincommunity.xyz,LIST
+HOST,cdn.protect.clerk.com,LIST
 HOST,cdn.shoppinggives.com,LIST
 HOST,cdn.simplelocalize.io,LIST
 HOST,cdn.sitesearch360.com,LIST
@@ -1508,7 +1505,6 @@ HOST,assets.buttondown.email,LIST
 HOST,assets.clever-cloud.com,LIST
 HOST,assets.clickfunnels.com,LIST
 HOST,assets.lemonsqueezy.com,LIST
-HOST,assets.mcp.corespeed.io,LIST
 HOST,assets.singaporeair.com,LIST
 HOST,assets.streamlinehq.com,LIST
 HOST,assets1.lottiefiles.com,LIST
@@ -1643,8 +1639,6 @@ HOST,pha-prx.ops.cloud.nx.app,LIST
 HOST,platforms.makemytrip.com,LIST
 HOST,prod-images.rippling.com,LIST
 HOST,service-icons.zeabur.com,LIST
-HOST,showcase.abovemarket.com,LIST
-HOST,spotlightimage.biggo.com,LIST
 HOST,static-assets.vinted.com,LIST
 HOST,static-forms.klaviyo.com,LIST
 HOST,static-r2.gear4music.com,LIST
@@ -1845,6 +1839,7 @@ HOST,static-assets-web.flixcart.com,LIST
 HOST,static.websites.data-crypt.com,LIST
 HOST,thumbnails.applegamingwiki.com,LIST
 HOST,uploads-cdn.omnicalculator.com,LIST
+HOST,cdn-resize-prod-com.500px.cloud,LIST
 HOST,cdn-widgetsrepository.yotpo.com,LIST
 HOST,cdn.techcommunity.microsoft.com,LIST
 HOST,datarouter.apps.netherrealm.com,LIST
@@ -2427,6 +2422,7 @@ HOST-SUFFIX,afp.com,LIST
 HOST-SUFFIX,afr.com,LIST
 HOST-SUFFIX,agrd.io,LIST
 HOST-SUFFIX,agu.org,LIST
+HOST-SUFFIX,aicu.cc,LIST
 HOST-SUFFIX,ak1.net,LIST
 HOST-SUFFIX,alfa.me,LIST
 HOST-SUFFIX,alt.com,LIST
@@ -10765,6 +10761,7 @@ HOST-SUFFIX,dafagood.com,LIST
 HOST-SUFFIX,dajiyuan.com,LIST
 HOST-SUFFIX,damplips.com,LIST
 HOST-SUFFIX,dandanzan.cc,LIST
+HOST-SUFFIX,danmakus.com,LIST
 HOST-SUFFIX,darktech.org,LIST
 HOST-SUFFIX,dartlang.org,LIST
 HOST-SUFFIX,dashlane.com,LIST
@@ -14526,6 +14523,7 @@ HOST-SUFFIX,sosreader.com,LIST
 HOST-SUFFIX,soul-plus.net,LIST
 HOST-SUFFIX,sourcehut.org,LIST
 HOST-SUFFIX,sowers.org.hk,LIST
+HOST-SUFFIX,spacedesk.net,LIST
 HOST-SUFFIX,spacemail.com,LIST
 HOST-SUFFIX,spaceship.com,LIST
 HOST-SUFFIX,spankbang.com,LIST
@@ -18088,7 +18086,6 @@ HOST-SUFFIX,staticblitz.com,LIST
 HOST-SUFFIX,staticimgly.com,LIST
 HOST-SUFFIX,staticstack.net,LIST
 HOST-SUFFIX,staticworld.net,LIST
-HOST-SUFFIX,steamserver.net,LIST
 HOST-SUFFIX,steamstatic.com,LIST
 HOST-SUFFIX,steel-storm.com,LIST
 HOST-SUFFIX,stimorolsex.com,LIST

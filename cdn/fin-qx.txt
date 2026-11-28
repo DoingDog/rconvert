@@ -1,4 +1,4 @@
-# cdn rules: 4790
+# cdn rules: 4781
 HOST,0x0.st,LIST
 HOST,eep.io,LIST
 HOST,img.gs,LIST
@@ -3534,8 +3534,6 @@ HOST-SUFFIX,h-cdn.co,LIST
 HOST-SUFFIX,hsto.org,LIST
 HOST-SUFFIX,jspm.dev,LIST
 HOST-SUFFIX,jspm.org,LIST
-HOST-SUFFIX,llnw.com,LIST
-HOST-SUFFIX,llnw.net,LIST
 HOST-SUFFIX,loli.net,LIST
 HOST-SUFFIX,mycdn.me,LIST
 HOST-SUFFIX,nel.goog,LIST
@@ -3607,9 +3605,6 @@ HOST-SUFFIX,javcdn.li,LIST
 HOST-SUFFIX,jbkcdn.io,LIST
 HOST-SUFFIX,kwcdn.com,LIST
 HOST-SUFFIX,lencr.org,LIST
-HOST-SUFFIX,lldns.net,LIST
-HOST-SUFFIX,llnwd.net,LIST
-HOST-SUFFIX,llnwi.net,LIST
 HOST-SUFFIX,missuo.ru,LIST
 HOST-SUFFIX,mlcdn.com,LIST
 HOST-SUFFIX,mqcdn.com,LIST
@@ -3953,7 +3948,6 @@ HOST-SUFFIX,ipfs.lain.la,LIST
 HOST-SUFFIX,ipfs.xoqq.ch,LIST
 HOST-SUFFIX,javhucdn.com,LIST
 HOST-SUFFIX,javplayer.me,LIST
-HOST-SUFFIX,jsdelivr.com,LIST
 HOST-SUFFIX,jsdelivr.net,LIST
 HOST-SUFFIX,kakaocdn.net,LIST
 HOST-SUFFIX,kirafile.com,LIST
@@ -4087,7 +4081,6 @@ HOST-SUFFIX,jdbstatic.com,LIST
 HOST-SUFFIX,jisuimage.com,LIST
 HOST-SUFFIX,kinja-img.com,LIST
 HOST-SUFFIX,klarnacdn.net,LIST
-HOST-SUFFIX,limelight.com,LIST
 HOST-SUFFIX,line-scdn.net,LIST
 HOST-SUFFIX,lowendbox.com,LIST
 HOST-SUFFIX,lr-ingest.com,LIST
@@ -4272,7 +4265,6 @@ HOST-SUFFIX,ipfs1.pixura.io,LIST
 HOST-SUFFIX,jpgjingpinx.com,LIST
 HOST-SUFFIX,kleecks-cdn.com,LIST
 HOST-SUFFIX,lbpictupian.com,LIST
-HOST-SUFFIX,llnw-trials.com,LIST
 HOST-SUFFIX,localizecdn.com,LIST
 HOST-SUFFIX,ltwebstatic.com,LIST
 HOST-SUFFIX,macysassets.com,LIST
@@ -4425,7 +4417,6 @@ HOST-SUFFIX,chesscomfiles.com,LIST
 HOST-SUFFIX,cloudfront.net.in,LIST
 HOST-SUFFIX,codepenassets.com,LIST
 HOST-SUFFIX,combinatronics.io,LIST
-HOST-SUFFIX,delvenetworks.com,LIST
 HOST-SUFFIX,devrum.uptime.com,LIST
 HOST-SUFFIX,digikeyassets.com,LIST
 HOST-SUFFIX,discourse-cdn.com,LIST

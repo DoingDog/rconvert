@@ -1,4 +1,4 @@
-# cdn rules: 4790
+# cdn rules: 4781
 DOMAIN,0x0.st
 DOMAIN,eep.io
 DOMAIN,img.gs
@@ -3534,8 +3534,6 @@ DOMAIN-SUFFIX,h-cdn.co
 DOMAIN-SUFFIX,hsto.org
 DOMAIN-SUFFIX,jspm.dev
 DOMAIN-SUFFIX,jspm.org
-DOMAIN-SUFFIX,llnw.com
-DOMAIN-SUFFIX,llnw.net
 DOMAIN-SUFFIX,loli.net
 DOMAIN-SUFFIX,mycdn.me
 DOMAIN-SUFFIX,nel.goog
@@ -3607,9 +3605,6 @@ DOMAIN-SUFFIX,javcdn.li
 DOMAIN-SUFFIX,jbkcdn.io
 DOMAIN-SUFFIX,kwcdn.com
 DOMAIN-SUFFIX,lencr.org
-DOMAIN-SUFFIX,lldns.net
-DOMAIN-SUFFIX,llnwd.net
-DOMAIN-SUFFIX,llnwi.net
 DOMAIN-SUFFIX,missuo.ru
 DOMAIN-SUFFIX,mlcdn.com
 DOMAIN-SUFFIX,mqcdn.com
@@ -3953,7 +3948,6 @@ DOMAIN-SUFFIX,ipfs.lain.la
 DOMAIN-SUFFIX,ipfs.xoqq.ch
 DOMAIN-SUFFIX,javhucdn.com
 DOMAIN-SUFFIX,javplayer.me
-DOMAIN-SUFFIX,jsdelivr.com
 DOMAIN-SUFFIX,jsdelivr.net
 DOMAIN-SUFFIX,kakaocdn.net
 DOMAIN-SUFFIX,kirafile.com
@@ -4087,7 +4081,6 @@ DOMAIN-SUFFIX,jdbstatic.com
 DOMAIN-SUFFIX,jisuimage.com
 DOMAIN-SUFFIX,kinja-img.com
 DOMAIN-SUFFIX,klarnacdn.net
-DOMAIN-SUFFIX,limelight.com
 DOMAIN-SUFFIX,line-scdn.net
 DOMAIN-SUFFIX,lowendbox.com
 DOMAIN-SUFFIX,lr-ingest.com
@@ -4272,7 +4265,6 @@ DOMAIN-SUFFIX,ipfs1.pixura.io
 DOMAIN-SUFFIX,jpgjingpinx.com
 DOMAIN-SUFFIX,kleecks-cdn.com
 DOMAIN-SUFFIX,lbpictupian.com
-DOMAIN-SUFFIX,llnw-trials.com
 DOMAIN-SUFFIX,localizecdn.com
 DOMAIN-SUFFIX,ltwebstatic.com
 DOMAIN-SUFFIX,macysassets.com
@@ -4425,7 +4417,6 @@ DOMAIN-SUFFIX,chesscomfiles.com
 DOMAIN-SUFFIX,cloudfront.net.in
 DOMAIN-SUFFIX,codepenassets.com
 DOMAIN-SUFFIX,combinatronics.io
-DOMAIN-SUFFIX,delvenetworks.com
 DOMAIN-SUFFIX,devrum.uptime.com
 DOMAIN-SUFFIX,digikeyassets.com
 DOMAIN-SUFFIX,discourse-cdn.com
