@@ -1,4 +1,4 @@
-# big-data rules: 7899
+# big-data rules: 7908
 HOST,0x0.st,LIST
 HOST,eep.io,LIST
 HOST,ghp.ci,LIST
@@ -596,6 +596,7 @@ HOST,s3.anilist.co,LIST
 HOST,s3.envato.com,LIST
 HOST,s3.go2778.com,LIST
 HOST,s4.anilist.co,LIST
+HOST,s53.erome.com,LIST
 HOST,sat.windy.com,LIST
 HOST,sft.if.usp.br,LIST
 HOST,sp.replit.com,LIST
@@ -1073,6 +1074,7 @@ HOST,dl.circleci.com,LIST
 HOST,dl.l.google.com,LIST
 HOST,dl.snipaste.com,LIST
 HOST,dl.vanadium.app,LIST
+HOST,download.cue.im,LIST
 HOST,dw.uptodown.net,LIST
 HOST,es.pinkbike.org,LIST
 HOST,eu1.hamreus.com,LIST
@@ -1315,6 +1317,7 @@ HOST,assets.xmind.net,LIST
 HOST,assets.zephr.com,LIST
 HOST,assets2.canny.io,LIST
 HOST,aus5.mozilla.org,LIST
+HOST,avatar.erome.com,LIST
 HOST,b2.mcarchive.net,LIST
 HOST,badges.gitter.im,LIST
 HOST,bbc.mp-pxcdn.com,LIST
@@ -1420,6 +1423,7 @@ HOST,f.convertkit.com,LIST
 HOST,fast.appcues.com,LIST
 HOST,fdn.gsmarena.com,LIST
 HOST,fedorapeople.org,LIST
+HOST,file-paa.zoom.us,LIST
 HOST,files.stripe.com,LIST
 HOST,files.svc.ui.com,LIST
 HOST,fonts.garmin.com,LIST
@@ -1469,6 +1473,7 @@ HOST,images.wikia.com,LIST
 HOST,images2.vudu.com,LIST
 HOST,img.adspower.net,LIST
 HOST,img.badgesize.io,LIST
+HOST,img.cf.47news.jp,LIST
 HOST,img.highporn.net,LIST
 HOST,img.informer.com,LIST
 HOST,img.javstore.net,LIST
@@ -2228,6 +2233,7 @@ HOST,image.yuntu.com.tw,LIST
 HOST,image.yymanhua.com,LIST
 HOST,imagecdn.mixlr.com,LIST
 HOST,imageio.forbes.com,LIST
+HOST,images.barrons.com,LIST
 HOST,images.g2crowd.com,LIST
 HOST,images.moegoat.com,LIST
 HOST,images.samsung.com,LIST
@@ -2347,6 +2353,7 @@ HOST,reader.readmoo.com,LIST
 HOST,registry.npmjs.com,LIST
 HOST,registry.npmjs.org,LIST
 HOST,registry.oomol.com,LIST
+HOST,releases.astral.sh,LIST
 HOST,repo.ialab.dsu.edu,LIST
 HOST,repo.sleeping.town,LIST
 HOST,repo2.shinjiru.com,LIST
@@ -3427,6 +3434,7 @@ HOST,repos.interior.edu.uy,LIST
 HOST,resize-image.vocus.cc,LIST
 HOST,resizing.flixster.com,LIST
 HOST,resource-accel.fs.com,LIST
+HOST,resource.flomoapp.com,LIST
 HOST,resource.logitech.com,LIST
 HOST,rest.happierleads.com,LIST
 HOST,rsync.uni-bayreuth.de,LIST
@@ -3825,6 +3833,7 @@ HOST,debian.netforce.hosting,LIST
 HOST,debian.repo.cure.edu.uy,LIST
 HOST,dennou-k.gfd-dennou.org,LIST
 HOST,devimages-cdn.apple.com,LIST
+HOST,digitalassets.tesla.com,LIST
 HOST,dlstats.izzyondroid.org,LIST
 HOST,download.ameliorated.io,LIST
 HOST,download.clashverge.dev,LIST

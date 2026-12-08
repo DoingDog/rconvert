@@ -1,4 +1,4 @@
-# proxy rules: 25603
+# proxy rules: 25617
 HOST,ip.cn,LIST
 HOST,rss.owo.nz,LIST
 HOST,api.msn.com,LIST
@@ -1832,6 +1832,7 @@ HOST-SUFFIX,bwh1.net,LIST
 HOST-SUFFIX,bwh8.net,LIST
 HOST-SUFFIX,bwin.com,LIST
 HOST-SUFFIX,bx.in.th,LIST
+HOST-SUFFIX,bybit.kz,LIST
 HOST-SUFFIX,byjav.me,LIST
 HOST-SUFFIX,c-ij.com,LIST
 HOST-SUFFIX,c.mi.com,LIST
@@ -2696,6 +2697,7 @@ HOST-SUFFIX,vgg8.com,LIST
 HOST-SUFFIX,via0.com,LIST
 HOST-SUFFIX,viber.co,LIST
 HOST-SUFFIX,viber.me,LIST
+HOST-SUFFIX,vibes.ai,LIST
 HOST-SUFFIX,viet.sex,LIST
 HOST-SUFFIX,viki.com,LIST
 HOST-SUFFIX,vimeo.fr,LIST
@@ -3235,6 +3237,7 @@ HOST-SUFFIX,bwh88.net,LIST
 HOST-SUFFIX,bwh89.net,LIST
 HOST-SUFFIX,bybit.biz,LIST
 HOST-SUFFIX,bybit.com,LIST
+HOST-SUFFIX,bybit.org,LIST
 HOST-SUFFIX,bycbe.com,LIST
 HOST-SUFFIX,bycsi.com,LIST
 HOST-SUFFIX,byjhd.com,LIST
@@ -4261,6 +4264,7 @@ HOST-SUFFIX,pycon.org,LIST
 HOST-SUFFIX,pypl.info,LIST
 HOST-SUFFIX,qattdh.cc,LIST
 HOST-SUFFIX,qcmod.xyz,LIST
+HOST-SUFFIX,qgcmz.com,LIST
 HOST-SUFFIX,qinav.com,LIST
 HOST-SUFFIX,qobuz.com,LIST
 HOST-SUFFIX,qoder.com,LIST
@@ -9512,6 +9516,7 @@ HOST-SUFFIX,yaptube.com,LIST
 HOST-SUFFIX,yarnpkg.com,LIST
 HOST-SUFFIX,yasni.co.uk,LIST
 HOST-SUFFIX,yavtube.com,LIST
+HOST-SUFFIX,yclients.ru,LIST
 HOST-SUFFIX,yepporn.com,LIST
 HOST-SUFFIX,yesasia.com,LIST
 HOST-SUFFIX,yhgwgtv.xyz,LIST
@@ -12005,6 +12010,7 @@ HOST-SUFFIX,wotblitz.com,LIST
 HOST-SUFFIX,wowgirls.com,LIST
 HOST-SUFFIX,wowstars.com,LIST
 HOST-SUFFIX,wpoforum.com,LIST
+HOST-SUFFIX,wsot2022.com,LIST
 HOST-SUFFIX,wtmobile.com,LIST
 HOST-SUFFIX,wuyefuli.org,LIST
 HOST-SUFFIX,www.antd.org,LIST
@@ -14044,6 +14050,7 @@ HOST-SUFFIX,scoreland.com,LIST
 HOST-SUFFIX,scorepass.com,LIST
 HOST-SUFFIX,scrolller.com,LIST
 HOST-SUFFIX,sdnitube.buzz,LIST
+HOST-SUFFIX,searchgpt.com,LIST
 HOST-SUFFIX,second-ns.com,LIST
 HOST-SUFFIX,seedmov18.com,LIST
 HOST-SUFFIX,seemyporn.com,LIST
@@ -14430,6 +14437,7 @@ HOST-SUFFIX,vscodeedu.com,LIST
 HOST-SUFFIX,vsemrabota.ru,LIST
 HOST-SUFFIX,vtsociety.org,LIST
 HOST-SUFFIX,w3schools.com,LIST
+HOST-SUFFIX,waifulabs.com,LIST
 HOST-SUFFIX,waldberies.ru,LIST
 HOST-SUFFIX,wallzhihu.com,LIST
 HOST-SUFFIX,wangjinbo.org,LIST
@@ -17797,6 +17805,7 @@ HOST-SUFFIX,onepornlist.com,LIST
 HOST-SUFFIX,onindiansex.com,LIST
 HOST-SUFFIX,oninstagram.com,LIST
 HOST-SUFFIX,onlysiterip.com,LIST
+HOST-SUFFIX,openaimerge.com,LIST
 HOST-SUFFIX,opendroneid.org,LIST
 HOST-SUFFIX,openlibrary.org,LIST
 HOST-SUFFIX,openreality.com,LIST
@@ -17832,6 +17841,7 @@ HOST-SUFFIX,paypal-login.us,LIST
 HOST-SUFFIX,paypal-team.com,LIST
 HOST-SUFFIX,paypalhere.info,LIST
 HOST-SUFFIX,paypalindia.com,LIST
+HOST-SUFFIX,payzonaecom.com,LIST
 HOST-SUFFIX,peachyforum.com,LIST
 HOST-SUFFIX,pearsoncred.com,LIST
 HOST-SUFFIX,pearsoned.co.nz,LIST
@@ -22147,6 +22157,7 @@ HOST-SUFFIX,alexanderstreet.com,LIST
 HOST-SUFFIX,aliassketchbook.com,LIST
 HOST-SUFFIX,alibabacloud.com.au,LIST
 HOST-SUFFIX,alibabacloud.com.my,LIST
+HOST-SUFFIX,alibabacloudsso.com,LIST
 HOST-SUFFIX,alldrawingshere.com,LIST
 HOST-SUFFIX,alljapanesepass.com,LIST
 HOST-SUFFIX,alphabetfinance.net,LIST
@@ -24880,6 +24891,7 @@ HOST-SUFFIX,xn----8sbwjbxyd.xn--p1ai,LIST
 HOST-SUFFIX,xn--90absjljw3g.xn--p1ai,LIST
 HOST-SUFFIX,xn--90aifd0azb.xn--p1acf,LIST
 HOST-SUFFIX,xn--gmq92kd2rm1kx34a.com,LIST
+HOST-SUFFIX,xn--tiq30f9x7a5ym3tz.com,LIST
 HOST-SUFFIX,xn--vuqv2cf7wzyig79c.com,LIST
 HOST-SUFFIX,young-amateur-movies.com,LIST
 HOST-SUFFIX,yourfantasybeginsnow.com,LIST
@@ -25485,6 +25497,7 @@ HOST-SUFFIX,xn----7sbhmncai5a0arm7c1e.xn--p1ai,LIST
 HOST-SUFFIX,akamaietpcompromisedmalwaretest.com,LIST
 HOST-SUFFIX,beatsbydresalesonline-australia.com,LIST
 HOST-SUFFIX,bestbuybusinessadvantageaccount.com,LIST
+HOST-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,LIST
 HOST-SUFFIX,internationalconnectionsacademy.com,LIST
 HOST-SUFFIX,monsterbeatsbydreaustraliacheap.com,LIST
 HOST-SUFFIX,xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g,LIST
@@ -25494,6 +25507,7 @@ HOST-SUFFIX,xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g,LIST
 HOST-SUFFIX,connaissancesfinancierespratiques.ca,LIST
 HOST-SUFFIX,europeansustainabledesigncouncil.com,LIST
 HOST-SUFFIX,europeansustainabledesigncouncil.net,LIST
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,LIST
 HOST-SUFFIX,xhpjc6-cdn-settings.appsflyersdk.com,LIST
 HOST-SUFFIX,cloudflare-terms-of-service-abuse.com,LIST
 HOST-SUFFIX,mastercardcenterforinclusivegrowth.org,LIST

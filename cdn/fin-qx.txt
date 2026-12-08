@@ -1,4 +1,4 @@
-# cdn rules: 4781
+# cdn rules: 4788
 HOST,0x0.st,LIST
 HOST,eep.io,LIST
 HOST,img.gs,LIST
@@ -426,6 +426,7 @@ HOST,s3.anilist.co,LIST
 HOST,s3.envato.com,LIST
 HOST,s3.go2778.com,LIST
 HOST,s4.anilist.co,LIST
+HOST,s53.erome.com,LIST
 HOST,sat.windy.com,LIST
 HOST,sp.replit.com,LIST
 HOST,st6-20.vk.com,LIST
@@ -954,6 +955,7 @@ HOST,assets.volvo.com,LIST
 HOST,assets.xmind.net,LIST
 HOST,assets.zephr.com,LIST
 HOST,assets2.canny.io,LIST
+HOST,avatar.erome.com,LIST
 HOST,badges.gitter.im,LIST
 HOST,blob.jortage.com,LIST
 HOST,bundlephobia.com,LIST
@@ -1034,6 +1036,7 @@ HOST,eslint-react.xyz,LIST
 HOST,f.convertkit.com,LIST
 HOST,fast.appcues.com,LIST
 HOST,fdn.gsmarena.com,LIST
+HOST,file-paa.zoom.us,LIST
 HOST,files.stripe.com,LIST
 HOST,files.svc.ui.com,LIST
 HOST,fino.svc.litv.tv,LIST
@@ -1068,6 +1071,7 @@ HOST,images.wikia.com,LIST
 HOST,images2.vudu.com,LIST
 HOST,img.adspower.net,LIST
 HOST,img.badgesize.io,LIST
+HOST,img.cf.47news.jp,LIST
 HOST,img.connatix.com,LIST
 HOST,img.highporn.net,LIST
 HOST,img.informer.com,LIST
@@ -1610,6 +1614,7 @@ HOST,image.yuntu.com.tw,LIST
 HOST,image.yymanhua.com,LIST
 HOST,imagecdn.mixlr.com,LIST
 HOST,imageio.forbes.com,LIST
+HOST,images.barrons.com,LIST
 HOST,images.g2crowd.com,LIST
 HOST,images.moegoat.com,LIST
 HOST,images.samsung.com,LIST
@@ -2451,6 +2456,7 @@ HOST,quests.armorgames.com,LIST
 HOST,resize-image.vocus.cc,LIST
 HOST,resizing.flixster.com,LIST
 HOST,resource-accel.fs.com,LIST
+HOST,resource.flomoapp.com,LIST
 HOST,resource.logitech.com,LIST
 HOST,rest.happierleads.com,LIST
 HOST,scontent.whatsapp.net,LIST
@@ -2758,6 +2764,7 @@ HOST,content.invisioncic.com,LIST
 HOST,creator-image.javhd.com,LIST
 HOST,cw-image-resizer.cwg.tw,LIST
 HOST,dd.blackhawknetwork.com,LIST
+HOST,digitalassets.tesla.com,LIST
 HOST,dlstats.izzyondroid.org,LIST
 HOST,doujin-assets.dmm.co.jp,LIST
 HOST,eaassets-a.akamaihd.net,LIST
