@@ -1,4 +1,4 @@
-# big-data rules: 7908
+# big-data rules: 7909
 HOST,0x0.st,LIST
 HOST,eep.io,LIST
 HOST,ghp.ci,LIST
@@ -1088,6 +1088,7 @@ HOST,fesdk.nexon.com,LIST
 HOST,file1.hkepc.net,LIST
 HOST,files.readme.io,LIST
 HOST,files.slack.com,LIST
+HOST,files.vmpal.com,LIST
 HOST,fonts.bunny.net,LIST
 HOST,fonts.gishan.cc,LIST
 HOST,fonts.reown.com,LIST

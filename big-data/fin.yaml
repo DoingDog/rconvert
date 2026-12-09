@@ -1,4 +1,4 @@
-# big-data rules: 7873
+# big-data rules: 7874
 payload:
   - "DOMAIN,0x0.st"
   - "DOMAIN,eep.io"
@@ -1089,6 +1089,7 @@ payload:
   - "DOMAIN,file1.hkepc.net"
   - "DOMAIN,files.readme.io"
   - "DOMAIN,files.slack.com"
+  - "DOMAIN,files.vmpal.com"
   - "DOMAIN,fonts.bunny.net"
   - "DOMAIN,fonts.gishan.cc"
   - "DOMAIN,fonts.reown.com"

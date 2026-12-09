@@ -1,4 +1,4 @@
-# proxy rules: 25623
+# proxy rules: 25622
 payload:
   - "DOMAIN,ip.cn"
   - "DOMAIN,rss.owo.nz"
@@ -108,7 +108,6 @@ payload:
   - "DOMAIN,ubisoft.siteintercept.qualtrics.com"
   - "DOMAIN,zftksc.cdn-settings.appsflyersdk.com"
   - "DOMAIN,aurora-customization-usw2.lithium.com"
-  - "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
   - "DOMAIN,live-patreon-marketing.pantheonsite.io"
   - "DOMAIN,cdn-spotify-experiments.conductrics.com"
   - "DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com"
