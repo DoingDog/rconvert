@@ -1,9 +1,12 @@
 # proxy rules: 25616
 HOST,ip.cn,LIST
+HOST,ntp.ufe.cz,LIST
 HOST,rss.owo.nz,LIST
 HOST,api.msn.com,LIST
 HOST,i.jeded.com,LIST
 HOST,ntp.time.nl,LIST
+HOST,time.nrc.ca,LIST
+HOST,time.ufe.cz,LIST
 HOST,yangzhi.app,LIST
 HOST,cdn.js7k.com,LIST
 HOST,holoxx.f5.si,LIST
@@ -19,6 +22,8 @@ HOST,rss.datuan.dev,LIST
 HOST,crl.versign.net,LIST
 HOST,rss.4040940.xyz,LIST
 HOST,rsshub.rss.tips,LIST
+HOST,time.chu.nrc.ca,LIST
+HOST,time.smg.gov.mo,LIST
 HOST,api.together.xyz,LIST
 HOST,ntppool1.time.nl,LIST
 HOST,ntppool2.time.nl,LIST
@@ -33,7 +38,6 @@ HOST,cisco.evergage.com,LIST
 HOST,courses.myecnu.org,LIST
 HOST,dl.begellhouse.com,LIST
 HOST,licdn.cn.cdn20.com,LIST
-HOST,ntp-c.colorado.edu,LIST
 HOST,rss.wudifeixue.com,LIST
 HOST,rsshub.asailor.org,LIST
 HOST,sgshort.wechat.com,LIST
@@ -60,16 +64,12 @@ HOST,ntp6.ntp-servers.net,LIST
 HOST,ntp7.ntp-servers.net,LIST
 HOST,rsshub.woodland.cafe,LIST
 HOST,testflight.apple.com,LIST
-HOST,utcnist.colorado.edu,LIST
 HOST,voice.telephony.goog,LIST
 HOST,1password.drift.click,LIST
 HOST,cdp.cloud.unity3d.com,LIST
 HOST,copilot.microsoft.com,LIST
 HOST,rsshub.email-once.com,LIST
 HOST,rsshub.rssforever.com,LIST
-HOST,ut1-time.colorado.edu,LIST
-HOST,utcnist2.colorado.edu,LIST
-HOST,utcnist3.colorado.edu,LIST
 HOST,ws.audioscrobbler.com,LIST
 HOST,databank.worldbank.org,LIST
 HOST,deribit.cdn.prismic.io,LIST
@@ -1316,6 +1316,7 @@ HOST-SUFFIX,pypl.tv,LIST
 HOST-SUFFIX,pyup.io,LIST
 HOST-SUFFIX,q13.com,LIST
 HOST-SUFFIX,quay.io,LIST
+HOST-SUFFIX,qwen.ai,LIST
 HOST-SUFFIX,qysg.cc,LIST
 HOST-SUFFIX,qzav.tv,LIST
 HOST-SUFFIX,r18.com,LIST
@@ -4274,6 +4275,7 @@ HOST-SUFFIX,quixel.se,LIST
 HOST-SUFFIX,quora.com,LIST
 HOST-SUFFIX,quran.com,LIST
 HOST-SUFFIX,qwant.com,LIST
+HOST-SUFFIX,qwenlm.ai,LIST
 HOST-SUFFIX,r18av.com,LIST
 HOST-SUFFIX,r18lu.com,LIST
 HOST-SUFFIX,rabota.by,LIST
@@ -6135,7 +6137,6 @@ HOST-SUFFIX,nsloon.com,LIST
 HOST-SUFFIX,ntdimg.com,LIST
 HOST-SUFFIX,ntp.nat.ms,LIST
 HOST-SUFFIX,ntp.nic.cz,LIST
-HOST-SUFFIX,ntp.ufe.cz,LIST
 HOST-SUFFIX,nu-bay.com,LIST
 HOST-SUFFIX,nudes7.com,LIST
 HOST-SUFFIX,nuexpo.com,LIST
@@ -9125,7 +9126,6 @@ HOST-SUFFIX,tigerbbs.cn,LIST
 HOST-SUFFIX,tiktokd.net,LIST
 HOST-SUFFIX,tiktokd.org,LIST
 HOST-SUFFIX,tiktokv.com,LIST
-HOST-SUFFIX,time.nrc.ca,LIST
 HOST-SUFFIX,timeinc.net,LIST
 HOST-SUFFIX,timeweb.com,LIST
 HOST-SUFFIX,tingtalk.me,LIST
