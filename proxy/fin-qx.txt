@@ -1,4 +1,4 @@
-# proxy rules: 25616
+# proxy rules: 25617
 HOST,ip.cn,LIST
 HOST,ntp.ufe.cz,LIST
 HOST,rss.owo.nz,LIST
@@ -5157,6 +5157,7 @@ HOST-SUFFIX,buck.build,LIST
 HOST-SUFFIX,budatt.com,LIST
 HOST-SUFFIX,bullog.org,LIST
 HOST-SUFFIX,bumptop.ca,LIST
+HOST-SUFFIX,buygpt.pro,LIST
 HOST-SUFFIX,buypass.no,LIST
 HOST-SUFFIX,buypass.se,LIST
 HOST-SUFFIX,buzzav.com,LIST

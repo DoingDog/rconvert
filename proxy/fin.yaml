@@ -1,4 +1,4 @@
-# proxy rules: 25622
+# proxy rules: 25623
 payload:
   - "DOMAIN,ip.cn"
   - "DOMAIN,ntp.ufe.cz"
@@ -5170,6 +5170,7 @@ payload:
   - "DOMAIN-SUFFIX,budatt.com"
   - "DOMAIN-SUFFIX,bullog.org"
   - "DOMAIN-SUFFIX,bumptop.ca"
+  - "DOMAIN-SUFFIX,buygpt.pro"
   - "DOMAIN-SUFFIX,buypass.no"
   - "DOMAIN-SUFFIX,buypass.se"
   - "DOMAIN-SUFFIX,buzzav.com"
