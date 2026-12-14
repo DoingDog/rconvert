@@ -1,4 +1,4 @@
-# proxy rules: 25617
+# proxy rules: 25618
 HOST,ip.cn,LIST
 HOST,ntp.ufe.cz,LIST
 HOST,rss.owo.nz,LIST
@@ -2497,6 +2497,7 @@ HOST-SUFFIX,quip.com,LIST
 HOST-SUFFIX,qwant.de,LIST
 HOST-SUFFIX,qwant.fr,LIST
 HOST-SUFFIX,qwant.it,LIST
+HOST-SUFFIX,qwen.com,LIST
 HOST-SUFFIX,r10s.com,LIST
 HOST-SUFFIX,radio.co,LIST
 HOST-SUFFIX,rael.org,LIST

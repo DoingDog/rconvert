@@ -1,4 +1,4 @@
-# proxy rules: 25623
+# proxy rules: 25624
 payload:
   - "DOMAIN,ip.cn"
   - "DOMAIN,ntp.ufe.cz"
@@ -2510,6 +2510,7 @@ payload:
   - "DOMAIN-SUFFIX,qwant.de"
   - "DOMAIN-SUFFIX,qwant.fr"
   - "DOMAIN-SUFFIX,qwant.it"
+  - "DOMAIN-SUFFIX,qwen.com"
   - "DOMAIN-SUFFIX,r10s.com"
   - "DOMAIN-SUFFIX,radio.co"
   - "DOMAIN-SUFFIX,rael.org"

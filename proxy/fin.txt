@@ -1,4 +1,4 @@
-# proxy rules: 25587
+# proxy rules: 25588
 DOMAIN,ip.cn
 DOMAIN,ntp.ufe.cz
 DOMAIN,rss.owo.nz
@@ -2492,6 +2492,7 @@ DOMAIN-SUFFIX,quip.com
 DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,r10s.com
 DOMAIN-SUFFIX,radio.co
 DOMAIN-SUFFIX,rael.org

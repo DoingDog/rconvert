@@ -1,4 +1,4 @@
-# proxy rules: 25452
+# proxy rules: 25453
 .eu
 .hk
 .jp
@@ -2352,6 +2352,7 @@ ip.cn
 .qwant.de
 .qwant.fr
 .qwant.it
+.qwen.com
 .r10s.com
 .radio.co
 .rael.org

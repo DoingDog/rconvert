@@ -1,4 +1,4 @@
-# dirt rules: 148422
+# dirt rules: 148387
 HOST,2mdn.net,LIST
 HOST,c.pki.goog,LIST
 HOST,i.dell.com,LIST
@@ -273,7 +273,6 @@ HOST-SUFFIX,2w.ma,LIST
 HOST-SUFFIX,3.biz,LIST
 HOST-SUFFIX,32.cn,LIST
 HOST-SUFFIX,36.la,LIST
-HOST-SUFFIX,37.cc,LIST
 HOST-SUFFIX,3v.do,LIST
 HOST-SUFFIX,4.biz,LIST
 HOST-SUFFIX,5.biz,LIST
@@ -724,7 +723,6 @@ HOST-SUFFIX,api.so,LIST
 HOST-SUFFIX,app.so,LIST
 HOST-SUFFIX,aqb.so,LIST
 HOST-SUFFIX,arp.cn,LIST
-HOST-SUFFIX,atb.so,LIST
 HOST-SUFFIX,aus.cc,LIST
 HOST-SUFFIX,ava.cn,LIST
 HOST-SUFFIX,ays.cn,LIST
@@ -3955,7 +3953,6 @@ HOST-SUFFIX,wzm.com,LIST
 HOST-SUFFIX,x-s3.cn,LIST
 HOST-SUFFIX,x2wt.cn,LIST
 HOST-SUFFIX,x6d.com,LIST
-HOST-SUFFIX,xa4.com,LIST
 HOST-SUFFIX,xawb.cn,LIST
 HOST-SUFFIX,xbds.cc,LIST
 HOST-SUFFIX,xbk.icu,LIST
@@ -5363,7 +5360,6 @@ HOST-SUFFIX,5gyx.net,LIST
 HOST-SUFFIX,5gzm.net,LIST
 HOST-SUFFIX,5i5j.com,LIST
 HOST-SUFFIX,5i5j.vip,LIST
-HOST-SUFFIX,5i5t.com,LIST
 HOST-SUFFIX,5i65.com,LIST
 HOST-SUFFIX,5i9u.com,LIST
 HOST-SUFFIX,5iag.com,LIST
@@ -6560,7 +6556,6 @@ HOST-SUFFIX,byit.top,LIST
 HOST-SUFFIX,byjd.com,LIST
 HOST-SUFFIX,bylw.com,LIST
 HOST-SUFFIX,bymz.net,LIST
-HOST-SUFFIX,byr.wiki,LIST
 HOST-SUFFIX,bysb.net,LIST
 HOST-SUFFIX,byts.com,LIST
 HOST-SUFFIX,byxx.com,LIST
@@ -14476,7 +14471,6 @@ HOST-SUFFIX,381pk.com,LIST
 HOST-SUFFIX,38566.org,LIST
 HOST-SUFFIX,38735.vip,LIST
 HOST-SUFFIX,38dh9.com,LIST
-HOST-SUFFIX,38hot.net,LIST
 HOST-SUFFIX,38hzt.com,LIST
 HOST-SUFFIX,38mhw.com,LIST
 HOST-SUFFIX,39655.com,LIST
@@ -15598,7 +15592,6 @@ HOST-SUFFIX,93913.com,LIST
 HOST-SUFFIX,93966.com,LIST
 HOST-SUFFIX,93sdk.com,LIST
 HOST-SUFFIX,93sem.com,LIST
-HOST-SUFFIX,93trf.com,LIST
 HOST-SUFFIX,93tyy.com,LIST
 HOST-SUFFIX,93you.com,LIST
 HOST-SUFFIX,94001.vip,LIST
@@ -19109,7 +19102,6 @@ HOST-SUFFIX,dnse8.net,LIST
 HOST-SUFFIX,dnse9.com,LIST
 HOST-SUFFIX,dnse9.net,LIST
 HOST-SUFFIX,dnsff.com,LIST
-HOST-SUFFIX,dnshe.com,LIST
 HOST-SUFFIX,dnsip.com,LIST
 HOST-SUFFIX,dnsip.net,LIST
 HOST-SUFFIX,dnsis.net,LIST
@@ -20419,7 +20411,6 @@ HOST-SUFFIX,g3wei.com,LIST
 HOST-SUFFIX,g5air.com,LIST
 HOST-SUFFIX,g5z8e.com,LIST
 HOST-SUFFIX,g6yhx.com,LIST
-HOST-SUFFIX,g768r.com,LIST
 HOST-SUFFIX,g80mx.com,LIST
 HOST-SUFFIX,g8fea.top,LIST
 HOST-SUFFIX,ga-me.com,LIST
@@ -25144,7 +25135,6 @@ HOST-SUFFIX,mangt.top,LIST
 HOST-SUFFIX,manjuu.cn,LIST
 HOST-SUFFIX,manli.ltd,LIST
 HOST-SUFFIX,manmu.net,LIST
-HOST-SUFFIX,manzx.com,LIST
 HOST-SUFFIX,mao35.com,LIST
 HOST-SUFFIX,maogp.com,LIST
 HOST-SUFFIX,maogx.win,LIST
@@ -29676,7 +29666,6 @@ HOST-SUFFIX,u0537.com,LIST
 HOST-SUFFIX,u3dcn.com,LIST
 HOST-SUFFIX,u3dol.com,LIST
 HOST-SUFFIX,u5wan.com,LIST
-HOST-SUFFIX,u69cn.com,LIST
 HOST-SUFFIX,u77.games,LIST
 HOST-SUFFIX,u8see.com,LIST
 HOST-SUFFIX,u99tt.com,LIST
@@ -32257,7 +32246,6 @@ HOST-SUFFIX,yeyou.com,LIST
 HOST-SUFFIX,yeyun.com,LIST
 HOST-SUFFIX,yf-ec.com,LIST
 HOST-SUFFIX,yf-zs.com,LIST
-HOST-SUFFIX,yf520.com,LIST
 HOST-SUFFIX,yfbzb.com,LIST
 HOST-SUFFIX,yfcdn.net,LIST
 HOST-SUFFIX,yfcrm.com,LIST
@@ -32982,6 +32970,7 @@ HOST-SUFFIX,z2sci.com,LIST
 HOST-SUFFIX,z3emc.com,LIST
 HOST-SUFFIX,z563if.cn,LIST
 HOST-SUFFIX,z68hg.com,LIST
+HOST-SUFFIX,z8api.com,LIST
 HOST-SUFFIX,z9cdn.com,LIST
 HOST-SUFFIX,zabxib.cn,LIST
 HOST-SUFFIX,zack.asia,LIST
@@ -33631,7 +33620,6 @@ HOST-SUFFIX,zsacg.com,LIST
 HOST-SUFFIX,zsamc.com,LIST
 HOST-SUFFIX,zsaxi.com,LIST
 HOST-SUFFIX,zsb2c.com,LIST
-HOST-SUFFIX,zsbyw.com,LIST
 HOST-SUFFIX,zscbd.com,LIST
 HOST-SUFFIX,zscch.com,LIST
 HOST-SUFFIX,zsdlw.com,LIST
@@ -36960,7 +36948,6 @@ HOST-SUFFIX,banwoo.net,LIST
 HOST-SUFFIX,banyac.com,LIST
 HOST-SUFFIX,banye.tech,LIST
 HOST-SUFFIX,banzhe.xyz,LIST
-HOST-SUFFIX,bao369.com,LIST
 HOST-SUFFIX,baocdn.com,LIST
 HOST-SUFFIX,baodian.cn,LIST
 HOST-SUFFIX,baofeng.la,LIST
@@ -44700,7 +44687,6 @@ HOST-SUFFIX,houdask.cn,LIST
 HOST-SUFFIX,houfaka.cn,LIST
 HOST-SUFFIX,houkai.com,LIST
 HOST-SUFFIX,houqun.net,LIST
-HOST-SUFFIX,house5.net,LIST
 HOST-SUFFIX,housoo.com,LIST
 HOST-SUFFIX,houxue.com,LIST
 HOST-SUFFIX,houzi8.com,LIST
@@ -60089,7 +60075,6 @@ HOST-SUFFIX,5kaixin.net,LIST
 HOST-SUFFIX,5khouse.com,LIST
 HOST-SUFFIX,5lanren.com,LIST
 HOST-SUFFIX,5tqjogo.com,LIST
-HOST-SUFFIX,5usport.com,LIST
 HOST-SUFFIX,5waihui.com,LIST
 HOST-SUFFIX,5xcloud.com,LIST
 HOST-SUFFIX,5xiaobo.com,LIST
@@ -63377,7 +63362,6 @@ HOST-SUFFIX,dajilin.com,LIST
 HOST-SUFFIX,dajinan.com,LIST
 HOST-SUFFIX,dajixie.com,LIST
 HOST-SUFFIX,dakejie.com,LIST
-HOST-SUFFIX,dalaosz.com,LIST
 HOST-SUFFIX,dali.com.cn,LIST
 HOST-SUFFIX,daliapp.net,LIST
 HOST-SUFFIX,dalicrm.com,LIST
@@ -65924,7 +65908,6 @@ HOST-SUFFIX,gxlzrcw.com,LIST
 HOST-SUFFIX,gxlzsmk.com,LIST
 HOST-SUFFIX,gxma123.com,LIST
 HOST-SUFFIX,gxmailu.com,LIST
-HOST-SUFFIX,gxmanyy.com,LIST
 HOST-SUFFIX,gxmeiao.com,LIST
 HOST-SUFFIX,gxmeike.com,LIST
 HOST-SUFFIX,gxmlyjy.com,LIST
@@ -69087,7 +69070,6 @@ HOST-SUFFIX,kolbuyer.cn,LIST
 HOST-SUFFIX,kolemay.com,LIST
 HOST-SUFFIX,kolinkai.cn,LIST
 HOST-SUFFIX,kolrank.com,LIST
-HOST-SUFFIX,kongapi.com,LIST
 HOST-SUFFIX,kongbai.fun,LIST
 HOST-SUFFIX,kongdao.com,LIST
 HOST-SUFFIX,kongden.com,LIST
@@ -69197,7 +69179,6 @@ HOST-SUFFIX,kukupig.com,LIST
 HOST-SUFFIX,kukuxiu.com,LIST
 HOST-SUFFIX,kuletco.com,LIST
 HOST-SUFFIX,kumeiwp.com,LIST
-HOST-SUFFIX,kunjuke.com,LIST
 HOST-SUFFIX,kunlunaq.cn,LIST
 HOST-SUFFIX,kunlunar.cn,LIST
 HOST-SUFFIX,kunlunbd.cn,LIST
@@ -74874,7 +74855,6 @@ HOST-SUFFIX,trisfal.com,LIST
 HOST-SUFFIX,trizmed.com,LIST
 HOST-SUFFIX,trpc.center,LIST
 HOST-SUFFIX,trucklc.com,LIST
-HOST-SUFFIX,trueart.com,LIST
 HOST-SUFFIX,trueeyu.com,LIST
 HOST-SUFFIX,trueful.com,LIST
 HOST-SUFFIX,truekex.com,LIST
@@ -78905,7 +78885,6 @@ HOST-SUFFIX,3songshu.com,LIST
 HOST-SUFFIX,3tinkers.com,LIST
 HOST-SUFFIX,3uairnet.com,LIST
 HOST-SUFFIX,3unshine.com,LIST
-HOST-SUFFIX,3wcoffee.com,LIST
 HOST-SUFFIX,3xinhome.com,LIST
 HOST-SUFFIX,3zmuseum.com,LIST
 HOST-SUFFIX,400qikan.com,LIST
@@ -89626,7 +89605,6 @@ HOST-SUFFIX,phwaioxbj.cn,LIST
 HOST-SUFFIX,piankuai.com,LIST
 HOST-SUFFIX,pianpian.net,LIST
 HOST-SUFFIX,pianyilo.com,LIST
-HOST-SUFFIX,piaobing.com,LIST
 HOST-SUFFIX,piaodian.net,LIST
 HOST-SUFFIX,piaododo.com,LIST
 HOST-SUFFIX,piaodown.com,LIST
@@ -100909,7 +100887,6 @@ HOST-SUFFIX,geely-vip.com,LIST
 HOST-SUFFIX,geelylaos.com,LIST
 HOST-SUFFIX,geermurmt.com,LIST
 HOST-SUFFIX,geeseteam.com,LIST
-HOST-SUFFIX,gegeselect.hk,LIST
 HOST-SUFFIX,geilijiasu.cn,LIST
 HOST-SUFFIX,geimaiapp.com,LIST
 HOST-SUFFIX,gelonghui.com,LIST
@@ -105050,7 +105027,6 @@ HOST-SUFFIX,nahuayuan.com,LIST
 HOST-SUFFIX,naibabiji.com,LIST
 HOST-SUFFIX,naideceas.com,LIST
 HOST-SUFFIX,nail-auto.com,LIST
-HOST-SUFFIX,nainiu23.site,LIST
 HOST-SUFFIX,naiveblue.com,LIST
 HOST-SUFFIX,naiwannet.com,LIST
 HOST-SUFFIX,naixue.com.cn,LIST
@@ -108540,7 +108516,6 @@ HOST-SUFFIX,usxszqpdm.com,LIST
 HOST-SUFFIX,usxzemrzx.com,LIST
 HOST-SUFFIX,utrustamc.com,LIST
 HOST-SUFFIX,uuedutech.com,LIST
-HOST-SUFFIX,uumachine.com,LIST
 HOST-SUFFIX,uuswirmam.com,LIST
 HOST-SUFFIX,uutuwoikg.com,LIST
 HOST-SUFFIX,uuwpoezms.com,LIST
@@ -115148,7 +115123,6 @@ HOST-SUFFIX,hobosgroup.com,LIST
 HOST-SUFFIX,homearch.store,LIST
 HOST-SUFFIX,homebehind.com,LIST
 HOST-SUFFIX,homedgroup.com,LIST
-HOST-SUFFIX,homeintour.com,LIST
 HOST-SUFFIX,homekoocdn.com,LIST
 HOST-SUFFIX,homelandol.com,LIST
 HOST-SUFFIX,homesir110.com,LIST
@@ -120996,7 +120970,6 @@ HOST-SUFFIX,youjiaxiao.com,LIST
 HOST-SUFFIX,youkongkan.com,LIST
 HOST-SUFFIX,youkongwan.com,LIST
 HOST-SUFFIX,youkuhonor.com,LIST
-HOST-SUFFIX,youkuyouku.pro,LIST
 HOST-SUFFIX,youliangda.com,LIST
 HOST-SUFFIX,youlong123.com,LIST
 HOST-SUFFIX,youmeng020.com,LIST
@@ -121441,7 +121414,6 @@ HOST-SUFFIX,zhuchengdc.com,LIST
 HOST-SUFFIX,zhuchuang.club,LIST
 HOST-SUFFIX,zhuhuotech.com,LIST
 HOST-SUFFIX,zhuishukan.com,LIST
-HOST-SUFFIX,zhuishuyun.com,LIST
 HOST-SUFFIX,zhujiajiao.com,LIST
 HOST-SUFFIX,zhujianapp.com,LIST
 HOST-SUFFIX,zhujiangrc.com,LIST
@@ -130031,7 +130003,6 @@ HOST-SUFFIX,dymusicvideo.com,LIST
 HOST-SUFFIX,dynabook-dbh.com,LIST
 HOST-SUFFIX,dyshortvideo.com,LIST
 HOST-SUFFIX,dzxiaoshipin.com,LIST
-HOST-SUFFIX,e-cig-market.com,LIST
 HOST-SUFFIX,e-cloudstore.com,LIST
 HOST-SUFFIX,e-pointchina.com,LIST
 HOST-SUFFIX,e-uniongroup.com,LIST
@@ -131861,7 +131832,6 @@ HOST-SUFFIX,petersonlian.com,LIST
 HOST-SUFFIX,petrostaroil.com,LIST
 HOST-SUFFIX,pftianshanno.com,LIST
 HOST-SUFFIX,pharnexcloud.com,LIST
-HOST-SUFFIX,phaser-china.com,LIST
 HOST-SUFFIX,philanthropy.xin,LIST
 HOST-SUFFIX,phoenixmiles.com,LIST
 HOST-SUFFIX,phoenixtv.com.cn,LIST
@@ -134714,7 +134684,6 @@ HOST-SUFFIX,fanqieopenpic.com,LIST
 HOST-SUFFIX,fanqieopenvod.com,LIST
 HOST-SUFFIX,fantawildintl.com,LIST
 HOST-SUFFIX,farlight84game.cn,LIST
-HOST-SUFFIX,fashionszshow.com,LIST
 HOST-SUFFIX,fastcadreader.com,LIST
 HOST-SUFFIX,faxianjingpin.com,LIST
 HOST-SUFFIX,feishu-staging.cn,LIST
@@ -140608,7 +140577,6 @@ HOST-SUFFIX,00ef6bce51ccd47d.com,LIST
 HOST-SUFFIX,0246b05e23a644b5.com,LIST
 HOST-SUFFIX,04c01e0ad4c891d7.com,LIST
 HOST-SUFFIX,08b68dbbbf876114.com,LIST
-HOST-SUFFIX,0d263788316151cb.com,LIST
 HOST-SUFFIX,14f99ce2609c0071.com,LIST
 HOST-SUFFIX,16fc0df828e1570e.com,LIST
 HOST-SUFFIX,1739705934745550.com,LIST
@@ -140721,7 +140689,6 @@ HOST-SUFFIX,byteairclassroom.com,LIST
 HOST-SUFFIX,bytepluspcs-test.com,LIST
 HOST-SUFFIX,c437dfd45f96b488.com,LIST
 HOST-SUFFIX,c6133f7f98120d7f.com,LIST
-HOST-SUFFIX,c705e5bdb71ae01d.com,LIST
 HOST-SUFFIX,caifuxingmingxue.com,LIST
 HOST-SUFFIX,cainiaojiaocheng.com,LIST
 HOST-SUFFIX,caixinfoundation.org,LIST
@@ -140808,7 +140775,6 @@ HOST-SUFFIX,cosmos-ucloud.com.cn,LIST
 HOST-SUFFIX,csec-tencentclb.work,LIST
 HOST-SUFFIX,cyclone-robotics.com,LIST
 HOST-SUFFIX,czech-visacenter.com,LIST
-HOST-SUFFIX,d0be5a65855b67f1.com,LIST
 HOST-SUFFIX,d2940a1d3924e37f.com,LIST
 HOST-SUFFIX,d9b5cc7f82ccfc18.com,LIST
 HOST-SUFFIX,daduoduozhenxuan.com,LIST
@@ -140838,7 +140804,6 @@ HOST-SUFFIX,douyinmusicvideo.com,LIST
 HOST-SUFFIX,douyinprivacypic.com,LIST
 HOST-SUFFIX,douyinshortvideo.com,LIST
 HOST-SUFFIX,duxiaomanfintech.com,LIST
-HOST-SUFFIX,e81fd4b49ca5e6a4.com,LIST
 HOST-SUFFIX,eastmannplastics.com,LIST
 HOST-SUFFIX,eastmoneyfutures.com,LIST
 HOST-SUFFIX,eastshanghaifair.com,LIST
