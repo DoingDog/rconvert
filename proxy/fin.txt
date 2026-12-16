@@ -1,4 +1,4 @@
-# proxy rules: 25588
+# proxy rules: 25591
 DOMAIN,ip.cn
 DOMAIN,ntp.ufe.cz
 DOMAIN,rss.owo.nz
@@ -256,6 +256,7 @@ DOMAIN-SUFFIX,skype
 DOMAIN-SUFFIX,sm.ms
 DOMAIN-SUFFIX,sr.ht
 DOMAIN-SUFFIX,t2.ru
+DOMAIN-SUFFIX,tb.ru
 DOMAIN-SUFFIX,tl.gd
 DOMAIN-SUFFIX,ts.la
 DOMAIN-SUFFIX,tx.me
@@ -12266,6 +12267,7 @@ DOMAIN-SUFFIX,akastream.com
 DOMAIN-SUFFIX,akastream.net
 DOMAIN-SUFFIX,akiba-web.com
 DOMAIN-SUFFIX,albastudio.co
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,alfadirect.ru
 DOMAIN-SUFFIX,alfera.com.my
 DOMAIN-SUFFIX,alforattv.net
@@ -16269,6 +16271,7 @@ DOMAIN-SUFFIX,swiss-turn.com
 DOMAIN-SUFFIX,swisssigner.ch
 DOMAIN-SUFFIX,swissstick.com
 DOMAIN-SUFFIX,t-investlab.ru
+DOMAIN-SUFFIX,t-static-wv.ru
 DOMAIN-SUFFIX,tabooporns.com
 DOMAIN-SUFFIX,tabustudios.co
 DOMAIN-SUFFIX,taiolongdh.sbs

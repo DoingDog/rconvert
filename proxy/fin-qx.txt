@@ -1,4 +1,4 @@
-# proxy rules: 25618
+# proxy rules: 25621
 HOST,ip.cn,LIST
 HOST,ntp.ufe.cz,LIST
 HOST,rss.owo.nz,LIST
@@ -261,6 +261,7 @@ HOST-SUFFIX,skype,LIST
 HOST-SUFFIX,sm.ms,LIST
 HOST-SUFFIX,sr.ht,LIST
 HOST-SUFFIX,t2.ru,LIST
+HOST-SUFFIX,tb.ru,LIST
 HOST-SUFFIX,tl.gd,LIST
 HOST-SUFFIX,ts.la,LIST
 HOST-SUFFIX,tx.me,LIST
@@ -12281,6 +12282,7 @@ HOST-SUFFIX,akastream.com,LIST
 HOST-SUFFIX,akastream.net,LIST
 HOST-SUFFIX,akiba-web.com,LIST
 HOST-SUFFIX,albastudio.co,LIST
+HOST-SUFFIX,alfabank.sale,LIST
 HOST-SUFFIX,alfadirect.ru,LIST
 HOST-SUFFIX,alfera.com.my,LIST
 HOST-SUFFIX,alforattv.net,LIST
@@ -16291,6 +16293,7 @@ HOST-SUFFIX,swiss-turn.com,LIST
 HOST-SUFFIX,swisssigner.ch,LIST
 HOST-SUFFIX,swissstick.com,LIST
 HOST-SUFFIX,t-investlab.ru,LIST
+HOST-SUFFIX,t-static-wv.ru,LIST
 HOST-SUFFIX,tabooporns.com,LIST
 HOST-SUFFIX,tabustudios.co,LIST
 HOST-SUFFIX,taiolongdh.sbs,LIST

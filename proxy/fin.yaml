@@ -1,4 +1,4 @@
-# proxy rules: 25624
+# proxy rules: 25627
 payload:
   - "DOMAIN,ip.cn"
   - "DOMAIN,ntp.ufe.cz"
@@ -274,6 +274,7 @@ payload:
   - "DOMAIN-SUFFIX,sm.ms"
   - "DOMAIN-SUFFIX,sr.ht"
   - "DOMAIN-SUFFIX,t2.ru"
+  - "DOMAIN-SUFFIX,tb.ru"
   - "DOMAIN-SUFFIX,tl.gd"
   - "DOMAIN-SUFFIX,ts.la"
   - "DOMAIN-SUFFIX,tx.me"
@@ -12294,6 +12295,7 @@ payload:
   - "DOMAIN-SUFFIX,akastream.net"
   - "DOMAIN-SUFFIX,akiba-web.com"
   - "DOMAIN-SUFFIX,albastudio.co"
+  - "DOMAIN-SUFFIX,alfabank.sale"
   - "DOMAIN-SUFFIX,alfadirect.ru"
   - "DOMAIN-SUFFIX,alfera.com.my"
   - "DOMAIN-SUFFIX,alforattv.net"
@@ -16304,6 +16306,7 @@ payload:
   - "DOMAIN-SUFFIX,swisssigner.ch"
   - "DOMAIN-SUFFIX,swissstick.com"
   - "DOMAIN-SUFFIX,t-investlab.ru"
+  - "DOMAIN-SUFFIX,t-static-wv.ru"
   - "DOMAIN-SUFFIX,tabooporns.com"
   - "DOMAIN-SUFFIX,tabustudios.co"
   - "DOMAIN-SUFFIX,taiolongdh.sbs"
